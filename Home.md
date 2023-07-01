@@ -1,6 +1,6 @@
 # Welcome to the Physical Neural Network wiki!
 
-# PHYSICAL NEURAL NETWORKS (FNS)
+# PHYSICAL NEURAL NETWORKS (PNN)
 Author: Dmitriy Anatolievich Zherdin, 01.07.2023
 There are two tendencies in modern science: 
 - The tendency to narrow specialization, which consists in the fact that from scientific disciplines are allocated more narrow directions, for example, among biologists it is not difficult to find scientists who have devoted all their life to the study of butterfly proboscis;
